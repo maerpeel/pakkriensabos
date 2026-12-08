@@ -1,0 +1,249 @@
+/* =========================
+   PASTEL BLUE THEME
+========================= */
+
+:root {
+    --blue: #a7d8f0;
+    --light-blue: #dff3ff;
+    --soft-blue: #edf8ff;
+    --dark-blue: #527d9b;
+    --white: #ffffff;
+    --text: #526b80;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: var(--soft-blue);
+
+    color: var(--text);
+    line-height: 1.8;
+}
+
+/* CONTAINER */
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(100, 160, 200, 0.2);
+    padding: 25px;
+}
+
+/* HEADER */
+
+.header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.judul {
+    font-size: 30px;
+    color: var(--dark-blue);
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+.nav {
+    display: flex;
+    list-style: none;
+    gap: 12px;
+}
+
+.nav li a {
+    text-decoration: none;
+    color: var(--dark-blue);
+    background-color: var(--light-blue);
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav li a:hover {
+    background-color: var(--blue);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* HERO / BANNER */
+
+.hero {
+    height: 300px;
+    border-radius: 20px;
+    margin: 15px 0 30px;
+
+    /* GANTI DENGAN GAMBAR HERO KAMU */
+    background-image: url("bg/esnupi.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* CONTENT */
+
+.content {
+    padding: 25px;
+    background-color: #f4faff;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.content h2 {
+    color: var(--dark-blue);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.content p {
+    color: var(--text);
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+/* PENULIS */
+
+.penulis {
+    font-size: 13px;
+    color: #91aabd;
+}
+
+.penulis a {
+    color: #6da9d1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: var(--light-blue);
+    text-align: center;
+    padding: 18px;
+    border-radius: 18px;
+    color: var(--dark-blue);
+}
+
+.copy {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ABOUT & CONTACT */
+
+.about,
+.contact {
+    background-color: #f4faff;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.about h2,
+.contact h2 {
+    color: var(--dark-blue);
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav li a {
+        padding: 8px 13px;
+        font-size: 13px;
+    }
+
+    .hero {
+        height: 200px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+}
+
+/* CONTACT LINKS */
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.contact-item {
+    width: 220px;
+    padding: 25px;
+    background-color: #e1f3ff;
+    border-radius: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #527d9b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(100, 160, 200, 0.15);
+}
+
+.contact-item i {
+    font-size: 40px;
+    margin-bottom: 12px;
+    color: #79b9df;
+}
+
+.contact-item span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact-item small {
+    font-size: 13px;
+    margin-top: 5px;
+    color: #7896aa;
+}
+
+.contact-item:hover {
+    background-color: #bde5fa;
+    transform: translateY(-7px);
+}
+
+.closing {
+    text-align: center !important;
+    margin-top: 25px;
+}
